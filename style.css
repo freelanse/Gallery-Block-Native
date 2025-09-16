@@ -1,0 +1,3 @@
+.gallery-block { margin: 20px 0; }
+.gallery-images { display: flex; flex-wrap: wrap; gap: 10px; }
+.gallery-images img { width: 150px; border-radius: 5px; }
